@@ -1,6 +1,6 @@
 # AS Notes Wiki
 
-Welcome to the AS Notes wiki. This wiki is maintained using [AS Notes](https://marketplace.visualstudio.com/items?itemName=appsoftwareltd.as-notes) itself -- cloned locally, edited in VS Code, and pushed back to GitHub.
+Welcome to the AS Notes wiki. This wiki is maintained using [AS Notes](https://marketplace.visualstudio.com/items?itemName=appsoftwareltd.as-notes) itself - cloned locally, edited in VS Code, and pushed back to GitHub.
 
 > **This is an example of GitHub wiki usage with AS Notes.** For full project documentation, visit [docs.asnotes.io](https://docs.asnotes.io). For the editing workflow used to maintain this wiki, see [Editing GitHub Wiki](https://docs.asnotes.io/editing-github-wiki.html).
 
